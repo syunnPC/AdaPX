@@ -1,0 +1,127 @@
+Original AdaPX code is licensed under Apache-2.0. See LICENSE.
+Third-party files and the portions incorporated from them retain the
+licenses identified in their source headers and below.
+
+The host embeds the AP boot ROM and GDP diagnostic image. The compiler
+embeds selected runtime routines and can copy them into GDP programs.
+The notices for those routines accompany distributions containing them.
+
+Rust host dependencies
+
+cfg-if 1.0.5
+Copyright (c) 2014 Alex Crichton.
+MIT OR Apache-2.0.
+Licenses/cfg-if-1.0.5/{LICENSE-MIT,LICENSE-APACHE}
+https://crates.io/crates/cfg-if/1.0.5
+
+libloading 0.8.9
+Copyright © 2015, Simonas Kazlauskas.
+ISC.
+Licenses/libloading-0.8.9/LICENSE
+https://crates.io/crates/libloading/0.8.9
+
+same-file 1.0.6
+Copyright (c) 2017 Andrew Gallant.
+Unlicense OR MIT.
+Licenses/same-file-1.0.6/
+https://crates.io/crates/same-file/1.0.6
+
+winapi-util 0.1.11 (Windows)
+Copyright (c) 2017 Andrew Gallant.
+Unlicense OR MIT.
+Licenses/winapi-util-0.1.11/
+https://crates.io/crates/winapi-util/0.1.11
+
+windows-sys 0.61.2 (Windows)
+Copyright (c) Microsoft Corporation.
+MIT OR Apache-2.0.
+Licenses/windows-sys-0.61.2/
+https://crates.io/crates/windows-sys/0.61.2
+
+windows-link 0.2.1 (Windows)
+Copyright (c) Microsoft Corporation.
+MIT OR Apache-2.0.
+Licenses/windows-link-0.2.1/{license-mit,license-apache-2.0}
+https://crates.io/crates/windows-link/0.2.1
+
+Compiler and guest runtime components
+
+LLVM 21.1.8
+Copyright holders include the LLVM Project contributors and the
+University of Illinois at Urbana-Champaign.
+Apache-2.0 with LLVM Exceptions, with legacy and third-party terms
+identified in the upstream notice.
+Licenses/llvm-21.1.8/LICENSE.TXT
+https://github.com/llvm/llvm-project/blob/llvmorg-21.1.8/llvm/LICENSE.TXT
+
+LLVM compiler-rt floating-point builtins 21.1.8
+Copyright holders include the LLVM Project contributors.
+Apache-2.0 WITH LLVM-exception.
+Licenses/compiler-rt-21.1.8/LICENSE.TXT
+https://github.com/llvm/llvm-project/tree/llvmorg-21.1.8/compiler-rt/lib/builtins
+
+OpenLibm 0.8.5 scalar math sources
+Copyright holders include Sun Microsystems, Inc. and David Schultz.
+Sun permission notices and BSD-2-Clause (s_exp2.c).
+AdaPX adapts the headers and IEEE word operations for the GDP target.
+Licenses/openlibm-0.8.5/{LICENSE.md,NOTICES.txt}
+https://github.com/JuliaMath/openlibm/tree/v0.8.5
+
+musl libc 1.2.5 (guest formatter adapted from src/stdio/vfprintf.c)
+Copyright © 2005-2020 Rich Felker, et al.
+MIT.
+Licenses/musl-1.2.5/COPYRIGHT
+https://musl.libc.org/
+
+Standard libraries and platform runtimes
+
+Rust Standard Library 1.93.1 (host executable)
+Copyright (c) The Rust Project Contributors.
+MIT OR Apache-2.0, except where the upstream copyright notices specify
+other terms.
+Licenses/rust-std-1.93.1/
+https://github.com/rust-lang/rust/tree/1.93.1/library
+
+GNU Compiler Collection runtime libraries (GNAT, libgcc and libstdc++)
+Checked against GCC 14.3.0 and the GCC 16 release branch.
+Copyright (C) Free Software Foundation, Inc.
+GPL-3.0-or-later WITH GCC-exception-3.1 for files bearing that grant.
+The exception covers eligible target-code combinations. Adapted GNAT
+runtime sources retain the terms identified in their file notices.
+Licenses/gcc-runtime/{COPYING3,COPYING.RUNTIME}
+https://gcc.gnu.org/git/?p=gcc.git
+
+Ada Reference Manual (standard library declarations in the guest runtime)
+Intermetrics, Inc. (copyright assigned to the U.S. Government),
+The MITRE Corporation and AXE Consultants.
+The applicable edition and amendments are identified in each source
+or its adjacent .license file. The original grants and alteration
+conditions are included in the notices for those declarations.
+Licenses/ada-reference-manual/
+https://www.adaic.org/resources/add_content/standards/22rm/html/RM-TTL.html
+
+GNU C Library 2.43 (Linux system C runtime and dynamic loader)
+Copyright (C) Free Software Foundation, Inc., and other contributors
+listed in the upstream license notices.
+LGPL-2.1-or-later, subject to file-specific terms in those notices.
+Licenses/glibc-2.43/
+https://www.gnu.org/software/libc/
+
+Lean Standard Library 4.36.0 (Std, imported by the formal proofs)
+Copyright holders include Lean FRO, LLC, Microsoft Corporation,
+Amazon.com, Inc. or its affiliates, the University of Cambridge,
+Lars König, Robin Arnez, and Robin Arnez, LLC.
+Apache-2.0.
+Licenses/lean-std-4.36.0/LICENSE
+https://github.com/leanprover/lean4/tree/v4.36.0/src/Std
+
+Standard library and system runtime versions depend on the toolchain
+and platform. The versions above identify the license sources checked
+for this project. Build tools and proof solvers are installed separately.
+
+TianoCore EDK II MdePkg headers (optional GDP UEFI application build)
+Copyright holders include Intel Corporation, Apple Inc., Arm, AMD,
+Hewlett-Packard, Hewlett Packard Enterprise and Loongson.
+BSD-2-Clause-Patent.
+Licenses/edk2/{License.txt,MdePkg-NOTICES.txt}
+https://github.com/tianocore/edk2/tree/aec2441aff9ab3f35ebe09d85847df46a523d21f/MdePkg/Include

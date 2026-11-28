@@ -1,0 +1,23 @@
+>?AdaPX-RT
+worker context activated
+native worker 1 00000025
+native reply 0000004a
+Type ? and press Enter to see commands.
+Send hex code length, data length, bytes, and byte sum.
+invalid module length
+Send hex code length, data length, bytes, and byte sum.
+invalid module length
+Send hex code length, data length, bytes, and byte sum.
+Stock total 0000008d
+Low-stock products 00000001
+Units received 00000096
+module completed
+Send hex code length, data length, bytes, and byte sum.
+module fault
+Send hex code length, data length, bytes, and byte sum.
+Ada module ran
+Out-of-range reading rejected
+module completed
+workers stopped
+worker context reclaimed
+done

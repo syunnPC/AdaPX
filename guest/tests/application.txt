@@ -1,0 +1,3 @@
+>?application elaborated
+application data verified
+application storage reclaimed

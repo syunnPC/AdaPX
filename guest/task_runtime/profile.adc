@@ -1,0 +1,21 @@
+--  SPDX-License-Identifier: Apache-2.0
+
+pragma Restrictions (Max_Protected_Entries => 1);
+pragma Restrictions (Max_Select_Alternatives => 0);
+pragma Restrictions (Max_Task_Entries => 0);
+pragma Restrictions (No_Asynchronous_Control);
+pragma Restrictions (No_Calendar);
+pragma Restrictions (No_Dynamic_Attachment);
+pragma Restrictions (No_Dynamic_CPU_Assignment);
+pragma Restrictions (No_Dynamic_Priorities);
+pragma Restrictions (No_Finalization);
+pragma Restrictions (No_Implicit_Heap_Allocations);
+pragma Restrictions (No_Local_Protected_Objects);
+pragma Restrictions (No_Protected_Type_Allocators);
+pragma Restrictions (No_Requeue_Statements);
+pragma Restrictions (No_Secondary_Stack);
+pragma Restrictions (No_Select_Statements);
+pragma Restrictions (No_Task_Allocators);
+pragma Restrictions (No_Task_Attributes_Package);
+pragma Restrictions (No_Terminate_Alternatives);
+pragma Restrictions (Simple_Barriers);

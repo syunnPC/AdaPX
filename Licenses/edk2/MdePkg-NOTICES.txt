@@ -1,0 +1,84 @@
+TianoCore EDK II MdePkg header notices
+aec2441aff9ab3f35ebe09d85847df46a523d21f
+
+Base.h
+Copyright (c) 2006 - 2021, Intel Corporation. All rights reserved.
+Portions copyright (c) 2008 - 2009, Apple Inc. All rights reserved.
+
+Guid/HiiFormMapMethodGuid.h
+Copyright (c) 2009 - 2018, Intel Corporation. All rights reserved.
+
+Guid/PcAnsi.h
+Ia32/ProcessorBind.h
+IndustryStandard/Acpi20.h
+Protocol/DevicePath.h
+Protocol/SerialIo.h
+Protocol/SimpleTextInEx.h
+Protocol/SimpleTextOut.h
+Uefi/UefiMultiPhase.h
+Uefi/UefiPxe.h
+Uefi.h
+Copyright (c) 2006 - 2018, Intel Corporation. All rights reserved.
+
+Guid/WinCertificate.h
+Copyright (c) 2006 - 2012, Intel Corporation. All rights reserved.
+
+IndustryStandard/Acpi10.h
+Copyright (c) 2006 - 2018, Intel Corporation. All rights reserved.
+Copyright (c) 2020, Arm Limited. All rights reserved.
+
+IndustryStandard/Acpi30.h
+Copyright (c) 2006 - 2018, Intel Corporation. All rights reserved.
+Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/Acpi40.h
+Copyright (c) 2010 - 2022, Intel Corporation. All rights reserved.
+Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/Acpi50.h
+Copyright (c) 2014 Hewlett-Packard Development Company, L.P.
+Copyright (c) 2011 - 2022, Intel Corporation. All rights reserved.
+Copyright (c) 2020, ARM Ltd. All rights reserved.
+Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/Acpi51.h
+Copyright (c) 2014 Hewlett-Packard Development Company, L.P.
+Copyright (c) 2014 - 2022, Intel Corporation. All rights reserved.
+(C) Copyright 2015 Hewlett Packard Enterprise Development LP
+Copyright (c) 2020, ARM Ltd. All rights reserved.
+Copyright (C) 2024, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/Acpi60.h
+Copyright (c) 2015 - 2022, Intel Corporation. All rights reserved.
+(C) Copyright 2015-2016 Hewlett Packard Enterprise Development LP
+Copyright (c) 2020, ARM Ltd. All rights reserved.
+Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/AcpiAml.h
+Copyright (c) 2011, Intel Corporation. All rights reserved.
+Copyright (c) 2019 - 2021, Arm Limited. All rights reserved.
+Copyright (C) 2026, Advanced Micro Devices, Inc. All rights reserved.
+
+IndustryStandard/Bluetooth.h
+Copyright (c) 2015 - 2017, Intel Corporation. All rights reserved.
+
+Protocol/SimpleTextIn.h
+Copyright (c) 2006 - 2011, Intel Corporation. All rights reserved.
+
+Uefi/UefiBaseType.h
+Copyright (c) 2006 - 2021, Intel Corporation. All rights reserved.
+Portions copyright (c) 2011 - 2016, ARM Ltd. All rights reserved.
+Copyright (c) 2020, Hewlett Packard Enterprise Development LP. All rights reserved.
+Copyright (c) 2022, Loongson Technology Corporation Limited. All rights reserved.
+
+Uefi/UefiGpt.h
+Copyright (c) 2006 - 2019, Intel Corporation. All rights reserved.
+
+Uefi/UefiInternalFormRepresentation.h
+Copyright (c) 2006 - 2018, Intel Corporation. All rights reserved.
+(C) Copyright 2016 Hewlett Packard Enterprise Development LP
+
+Uefi/UefiSpec.h
+Copyright (c) 2006 - 2021, Intel Corporation. All rights reserved.
+Portions Copyright (c) 2020, Hewlett Packard Enterprise Development LP. All rights reserved.
+Copyright (c) 2022, Loongson Technology Corporation Limited. All rights reserved.

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+
+/bridge/lib/
+/bridge/obj/
+/core/obj/
+/core/bin/
+/host/target/
+/compiler/build/
+/firmware/build/
+/guest/build/
+.ruff_cache/
+__pycache__/
+.*.sw[a-p]

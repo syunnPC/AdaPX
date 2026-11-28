@@ -1,0 +1,39 @@
+--  SPDX-License-Identifier: Apache-2.0
+
+with "../../bridge/adapx.gpr";
+with "../../build_paths.gpr";
+
+project Runner is
+   for Languages use ("C");
+   for Source_Dirs use (".");
+   for Source_Files use ("run_object.c");
+   for Object_Dir use "../../bridge/obj/compiler-runner";
+   for Exec_Dir use "../../bridge/lib";
+   for Main use ("run_object.c");
+
+   package Builder is
+      for Executable ("run_object.c") use "adapx-compiler-test-runner";
+   end Builder;
+
+   package Compiler is
+      for Default_Switches ("C") use
+        (Build_Paths.Source_Path_Map,
+         "-std=c11",
+         "-Wall",
+         "-Wextra",
+         "-Wpedantic",
+         "-Werror",
+         "-Wformat=2",
+         "-Wshadow",
+         "-Wstrict-prototypes",
+         "-Wmissing-prototypes",
+         "-Wundef",
+         "-Wcast-qual",
+         "-Wwrite-strings",
+         "-Wvla",
+         "-Wswitch-enum",
+         "-Wconversion",
+         "-Wsign-conversion",
+         "-I" & Project'Project_Dir & "../../bridge");
+   end Compiler;
+end Runner;

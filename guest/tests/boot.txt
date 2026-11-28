@@ -1,0 +1,41 @@
+>?AdaPX-RT
+worker context activated
+native worker 1 00000025
+native reply 0000004a
+Type ? and press Enter to see commands.
+1-5 run the sample with that count
+s checks storage, t reads the GDP clock
+l loads a native module over serial
+r restarts workers, f tests a worker fault, q quits
+storage fragmented
+storage descriptors exhausted
+storage reclaimed and reused
+storage fragmented
+storage descriptors exhausted
+storage reclaimed and reused
+clock
+native worker 2 00000005
+native reply 0000000a
+sample 1 at 00000000
+sample 2 at 00000002
+sample 3 at 00000004
+sample 4 at 00000006
+sample 5 at 00000008
+workers stopped
+workers restarted
+native worker 1 00000003
+native reply 00000006
+sample 1 at 00000000
+sample 2 at 00000002
+sample 3 at 00000004
+native worker fault
+workers stopped
+workers restarted
+native worker 1 00000002
+native reply 00000004
+sample 1 at 00000000
+sample 2 at 00000002
+clock
+workers stopped
+worker context reclaimed
+done

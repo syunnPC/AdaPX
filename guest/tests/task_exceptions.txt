@@ -1,0 +1,2 @@
+>?task 1: TASKS.FAILURE
+task handled both exceptions

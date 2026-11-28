@@ -1,0 +1,19 @@
+--  SPDX-License-Identifier: Apache-2.0
+
+with "../build_paths.gpr";
+
+library project AdaPX is
+   for Source_Dirs use ("src", "../core/src");
+   for Object_Dir use "obj";
+   for Library_Dir use "lib";
+   for Library_Name use "adapx";
+   for Library_Kind use "dynamic";
+   for Library_Interface use ("AdaPX_API");
+   for Library_Auto_Init use "true";
+   package Compiler is
+      for Default_Switches ("Ada") use
+        (Build_Paths.Source_Path_Map, "-gno-record-gcc-switches",
+         "-O2", "-gnat2022", "-gnata", "-gnato", "-gnatyg", "-gnatw.e",
+         "-gnatwe");
+   end Compiler;
+end AdaPX;

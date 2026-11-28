@@ -1,0 +1,5 @@
+--  SPDX-License-Identifier: Apache-2.0
+
+abstract project Build_Paths is
+   Source_Path_Map := "-ffile-prefix-map=" & Project'Project_Dir & "=./";
+end Build_Paths;

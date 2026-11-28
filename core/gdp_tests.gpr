@@ -1,0 +1,16 @@
+--  SPDX-License-Identifier: Apache-2.0
+
+with "gdp.gpr";
+with "../build_paths.gpr";
+
+project GDP_Tests is
+   for Source_Dirs use ("tests");
+   for Object_Dir use "obj/tests";
+   for Main use ("gdp_tests.adb");
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        (Build_Paths.Source_Path_Map, "-gno-record-gcc-switches",
+         "-gnat2022", "-gnata", "-gnatyg", "-gnatw.e", "-gnatwe");
+   end Compiler;
+end GDP_Tests;
